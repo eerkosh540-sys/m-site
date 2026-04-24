@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой простой сайт</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            margin: 0;
+        }
+        header {
+            background: #333;
+            color: white;
+            padding: 15px;
+        }
+        main {
+            padding: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background: #007BFF;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Привет, это мой сайт 👋</h1>
+</header>
+
+<main>
+    <p>Это самый простой HTML сайт.</p>
+    <button onclick="showMessage()">Нажми меня</button>
+</main>
+
+<script>
+    function showMessage() {
+        alert("Ты нажал кнопку!");
+    }
+</script>
+
+</body>
+</html>
